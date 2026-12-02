@@ -1,0 +1,43 @@
+{
+  "name": "Not in my JD",
+  "resolution": [1080, 1920],
+  "pacing": "natural",
+  "graphics": "minimal",
+  "max_seconds": 60,
+  "colors": {
+    "main": "#4F0D0D",
+    "pop": "#A32857",
+    "light": "#F3EAD2",
+    "soft": "#F4ECC2",
+    "caption": "#FFFFFF",
+    "caption_accent": "#F4ECC2"
+  },
+  "capcut": false,
+  "sfx": "subtle",
+  "deliver_dir": "~/Movies/Not in my JD reels",
+  "grade": null,
+  "require_carousel": false,
+  "no_carousel_ok": true,
+  "title_outline": "#4F0D0D",
+  "title_y": 380,
+  "captions": {
+    "mode": "word",
+    "case": "sentence",
+    "size": 96,
+    "y": 1250,
+    "style": "editorial"
+  },
+  "fonts": {
+    "head": { "family": "Playfair Display", "file": "~/reels/fonts/PlayfairDisplay-Bold.ttf", "weight": 700 },
+    "body": { "family": "DM Sans", "file": "~/reels/fonts/DMSans-Medium.ttf", "weight": 500 },
+    "accent": { "family": "Playfair Display", "file": "~/reels/fonts/PlayfairDisplay-Italic.ttf", "weight": 400, "style": "italic" }
+  },
+  "podcast": {
+    "hosts": ["Noor", "Shei"],
+    "guest_card": true,
+    "reframe": "follow-speaker",
+    "clip_seconds": [20, 60],
+    "clips_per_episode": 5,
+    "exports": ["instagram", "tiktok"]
+  }
+}
