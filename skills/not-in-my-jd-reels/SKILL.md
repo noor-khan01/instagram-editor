@@ -16,7 +16,7 @@ Workspace: `~/reels/` unless `REELS_HOME` is set. Each episode gets `~/reels/<yy
 
 ## Step 0: brand file
 
-- No `~/reels/brand.json`? Copy `brand/brand.json` and `brand/brand.md` from this skill into `~/reels/`, show the person the short summary at the top of `brand.md` and ask "anything to change?". Only run the full interview in `references/setup-interview.md` if they want to start from scratch.
+- No `~/reels/brand.json`? Copy `brand/brand.json`, `brand/brand.md` and `brand/spellings.json` from this skill into `~/reels/`, show the person the short summary at the top of `brand.md` and ask "anything to change?". Only run the full interview in `references/setup-interview.md` if they want to start from scratch.
 - Brand fonts: download Playfair Display and DM Sans from Google Fonts into `~/reels/fonts/` (file names as in `brand.json`).
 - Read `brand.md` and `brand.json` in full before every edit. Their rules win over your taste.
 - Run `bash scripts/doctor.sh` once per machine.
@@ -26,6 +26,7 @@ Workspace: `~/reels/` unless `REELS_HOME` is set. Each episode gets `~/reels/<yy
 Ask, if it isn't obvious from the files:
 
 - **Episode number and guest** (name, job title, company), for the name card. Never guess a guest's details.
+- **Spellings.** Add the guest's name, their company and any product names to `~/reels/spellings.json` (copy `brand/spellings.json` there the first time). The transcriber fixes these automatically, so captions spell "Not in my JD", "Shei", "PMM" and the guest's name right. Anything it still gets wrong is fixed on the review page and then added to the list.
 - **Camera setup.** One wide shot of everyone, or one camera per person? See `references/podcast.md`.
 - **Audio.** The DJI Mic 2 receiver can record each mic on its own channel, which makes "who is speaking" far more reliable than reading lip movement. Use separate tracks when they exist.
 
@@ -33,7 +34,7 @@ Copy files into the episode folder. Never edit the originals.
 
 ## Step 2: find the moments
 
-Transcribe the full episode once (`python3 scripts/transcribe.py <episode> episode_transcript.json`). Then read it and propose **5 clips** (`brand.json` `podcast.clips_per_episode`), each **20 to 60 s**, as a numbered list:
+Clean the audio first (`bash scripts/clean_audio.sh <episode> episode_voice.wav`, add `--denoise` for a noisy room), then transcribe the full episode once (`python3 scripts/transcribe.py <episode> episode_transcript.json`). With an ElevenLabs key in `~/.config/reels/.env` the word timing is tighter (captions land exactly on the word); without one, local Whisper is free but can drift about 0.3 s. Then read it and propose **5 clips** (`brand.json` `podcast.clips_per_episode`), each **20 to 60 s**, as a numbered list:
 
 `[start - end] working title · why it works · which pillar`
 

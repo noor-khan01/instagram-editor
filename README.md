@@ -9,7 +9,7 @@ Noor's reel editor for the Not in my JD podcast. You drop in a filmed episode, a
 1. **Drop in the episode.** Tell Claude: "make reels from this episode" and give it the file(s).
 2. **Pick the moments.** Claude reads the whole episode and suggests 5 clips (20 to 60 seconds each), with why each one works and which pillar it fits. You choose.
 3. **Vertical, following the conversation.** Each clip is cropped from landscape to 9:16, cutting to whoever is speaking. You can ask for a split screen when the reaction matters as much as the line.
-4. **Polish.** The audio is cleaned and the ums trimmed. Captions go on word by word, plus a hook title in the first 2 seconds, the guest's name card and the end card.
+4. **Polish.** The audio is cleaned and the ums trimmed. Captions go on word by word, spelled right from a word list of names and show words (Not in my JD, Shei, PMM, each guest's name), and anything still wrong is a tap to fix on the review page. There is also a hook title in the first 2 seconds, the guest's name card and the end card.
 5. **Approve.** A private review page lets you trim words, fix captions and check graphics before anything renders.
 6. **Post.** The finished 1080x1920 MP4 lands in `Movies/Not in my JD reels`, with a caption drafted for Instagram and one for TikTok.
 

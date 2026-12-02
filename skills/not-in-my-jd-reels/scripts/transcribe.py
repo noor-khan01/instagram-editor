@@ -49,4 +49,8 @@ else:
     subprocess.run(["npx", "-y", "hyperframes", "transcribe", str(src), "-d", str(d), "--json", "--model", "small.en"], capture_output=True, check=True)
     words = json.load(open(d / "transcript.json"))
     print(f"transcribed with local Whisper (no ElevenLabs key): {len(words)} words - timing can drift ~0.3 s")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from spellings import fix
+words, n = fix(words)
+if n: print(f"spellings: fixed {n} (names and show words, from spellings.json)")
 json.dump(words, open(out, "w"))
