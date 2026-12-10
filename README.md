@@ -48,6 +48,10 @@ skills/not-in-my-jd-reels/
 - Three-person episodes (host, host and guest)
 - Confirm the brand file, CTA and caption style with Shei
 
+## HyperFrames skills
+
+The captions and graphics are rendered with HeyGen's HyperFrames. Its skills are in `.claude/skills/`, so Claude Code picks them up automatically in this repo. See [.claude/skills/README.md](.claude/skills/README.md) for what each one does and the optional keys.
+
 ## Credits
 
 Built on two open-source projects, both MIT licensed:
