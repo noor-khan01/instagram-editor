@@ -8,3 +8,5 @@ This project combines and adapts code from two MIT-licensed projects. Their lice
 | [Clipify](https://github.com/louisedesadeleer/clipify) | Louise de Sadeleer | `5f6b75e6c0bfdce3cc9c78b850a67e23d65d9783` | `skills/not-in-my-jd-reels/scripts/clips/` (analyze.py, build_pan.py, build_ass.py, audio_align.py). `references/podcast.md` adapts her reframing steps. |
 
 New for Not in my JD: `scripts/spellings.py` and `brand/spellings.json` (caption spelling list), `SKILL.md` (the podcast pipeline), `brand/`, `references/podcast.md` (podcast reframing, safe area, three-person notes) and this README.
+
+The HyperFrames skills in `.claude/skills/` (hyperframes, hyperframes-cli, hyperframes-registry, media-use) are from [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) by HeyGen, Apache 2.0, unchanged. Licence: `.claude/skills/HYPERFRAMES-LICENSE`.
